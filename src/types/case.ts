@@ -6,7 +6,7 @@ export interface Case {
   layout: string;
   material: string;
   model: string;
-  pcpType: 'Solder' | 'Hotswap';
+  pcbType: 'Solder' | 'Hotswap';
   plate: string;
   software?: 'ZMK' | 'QMK' | 'Other';
   switchCount: number;
